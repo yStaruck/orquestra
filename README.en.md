@@ -1,105 +1,108 @@
 <div align="center">
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/topo/m/header-en-dark.svg">
-  <source media="(max-width: 600px)" srcset="docs/img/topo/m/header-en-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/topo/header-en-dark.svg">
-  <img src="docs/img/topo/header-en-light.svg" alt="Orquestra, a coding agent studio for Windows. Preview 0.3.0-alpha.5." width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/topo/m/partitura-en-dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/img/topo/m/partitura-en-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/topo/partitura-en-dark.svg">
+  <img src="docs/img/topo/partitura-en-light.svg" alt="Orquestra. A staff with five lines, one per branch. Notes go through proposal, review and critique and reach your decision. Whatever fails is repeated." width="100%">
 </picture>
 
-<sub>[Português](README.md) · **English**</sub>
+**A Windows studio where conversations, terminal, agents and branches live in the same project.**
 
-**A Windows studio where chats, terminal, agents and Git worktrees live in the same project.**
-
-<sub>[What you can do](#what-you-can-do) · [Token savings](#token-savings) · [Security](#security-and-privacy)</sub>
+[Pick a path](#pick-a-path) · [Savings](#token-savings) · [Security](#security) · [Português](README.md)
 
 </div>
 
-## What it is
-
-You open a folder and work with local models or with the agent CLIs you already have installed. Each task that changes code runs in its own Git worktree. You compare the results and decide what to merge. Nothing is merged on its own.
-
-It is a preview. There are limits and open validations. The app interface is also in Portuguese, so button names below are shown as they appear on screen.
-
-![Orquestra start screen with projects on the left, Git actions and detected agents, in a test scenario](docs/img/inicio.png)
-
-<sub>Screenshots use demo data. Model availability depends on your local installation.</sub>
-
-## What you can do
-
-| Starting point | Path |
-| --- | --- |
-| A folder, with or without Git | **Abrir pasta** (Open folder) → **Chat** |
-| A GitHub repository | **GitHub** → sign in, pick repository and destination → **Clonar e abrir** (Clone and open) |
-| An idea | **Novo projeto** (New project) creates a folder with a README. In **Fluxos** (Flows), describe the result |
-| A CLI you already have | Open the project **Terminal**. **Ctrl + J** goes back to the chat |
-| Parallel tasks | **Coordenar lote** (Coordinate batch), up to six tasks, in a repository with an initial commit |
-
-Recognized agents: Claude Code (read), Codex (can write in the task worktree), GitHub Copilot (conversation), Antigravity (planning), Aider and OpenCode (with local Ollama). The chat uses llama.cpp, Ollama or LM Studio.
-
-### Flows: one proposal, two readings and your decision
-
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/topo/m/fluxo-en-dark.svg">
-  <source media="(max-width: 600px)" srcset="docs/img/topo/m/fluxo-en-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/topo/fluxo-en-dark.svg">
-  <img src="docs/img/topo/fluxo-en-light.svg" alt="Flow in four steps: the implementer's proposal, a review of the criteria, a critique of the proposal and verdict, and your decision." width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/img/estudio/inicio-dark.webp">
+  <img src="docs/img/estudio/passeio.webp" alt="A tour of Orquestra: home, chat, flows and preferences, each in a different theme. Sample data." width="100%">
 </picture>
 
-A failure can send the work back to the implementer, within the round limit you set. The flow works with text. Your approval unlocks the preparation of a Git batch, and you review the instructions before any CLI starts.
+## Pick a path
+
+Tap one to see the screen. The app interface is in Portuguese.
 
 <details>
-<summary><b>See the flow editor</b></summary>
+<summary><b>Talk about a project</b></summary>
 
-![Flow editor with local models, suggestions and review cycle](docs/img/fluxos.png)
+Open a folder and ask. With a local model it works offline. Pin a decision, search conversations with **Ctrl + K**, or turn the question into a flow.
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/estudio/m-chat-dark.webp">
+  <source media="(max-width: 600px)" srcset="docs/img/estudio/m-chat-light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/estudio/chat-dark.webp">
+  <img src="docs/img/estudio/chat-light.webp" alt="Chat with conversation search, code with a copy button and actions on each answer." width="100%">
+</picture>
 
 </details>
 
-### Context you can inspect
-
-- **Fixar** (Pin) keeps a decision in the context.
-- **Ver contexto** (View context) shows the message before it is sent.
-- **Memória** (Memory) is optional and retrieves up to two related excerpts from the same project. Private conversations are left out.
-
 <details>
-<summary><b>See the chat</b></summary>
+<summary><b>Refine an idea in Fluxos (flows)</b></summary>
 
-![Chat with history, suggestions, memory controls and activity](docs/img/chat.png)
+One agent proposes, another reviews, a third critiques. Whatever fails goes back, within the round limit you set. Nothing moves without your approval.
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/estudio/m-fluxos-dark.webp">
+  <source media="(max-width: 600px)" srcset="docs/img/estudio/m-fluxos-light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/estudio/fluxos-dark.webp">
+  <img src="docs/img/estudio/fluxos-light.webp" alt="Flows with history on the left, the proposal in the center and each review step on the right." width="100%">
+</picture>
 
 </details>
 
-### Your way
+<details>
+<summary><b>Split work between agents</b></summary>
 
-**Preferências → Aparência** (**Ctrl + ,**) offers seven themes: Orquestra, Grafite, Aurora, Âmbar, Nebulosa, Marfim and Alto contraste (high contrast). The terminal can follow the theme or use its own palette.
+Up to six tasks at once, each in its own Git worktree. You compare the results and decide what to merge.
+
+| Agent | What it does here |
+| --- | --- |
+| Codex | writes in the task worktree |
+| Claude Code | reads and analyzes |
+| GitHub Copilot | chats |
+| Antigravity | plans |
+| Aider and OpenCode | use local Ollama models |
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/estudio/m-inicio-dark.webp">
+  <source media="(max-width: 600px)" srcset="docs/img/estudio/m-inicio-light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/estudio/inicio-dark.webp">
+  <img src="docs/img/estudio/inicio-light.webp" alt="Home with three paths: talk about a project, new task and split between agents." width="100%">
+</picture>
+
+</details>
 
 <details>
-<summary><b>See the themes</b></summary>
+<summary><b>Make it yours</b></summary>
 
-![Appearance preferences with seven themes, accent and density](docs/img/temas.png)
+Seven themes, accent color, a terminal palette of its own and text size with **Ctrl +** and **Ctrl −**. Can't find a setting? Search in **Preferências** (**Ctrl + ,**).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/estudio/preferencias-dark.webp">
+  <img src="docs/img/estudio/preferencias-light.webp" alt="Preferences with settings search and seven themes." width="100%">
+</picture>
 
 </details>
 
 ## Token savings
 
-Orquestra builds a map of the code on your PC and sends it along with the request. The agent knows where to look and takes fewer search turns. The map uses no model and has at most 1,900 tokens. Lines that look like credentials are left out. It applies to Claude, Codex and Antigravity. Copilot does not receive the map.
+Orquestra builds a map of the code on your PC and sends it with the request. The agent searches less.
 
-| Claude Haiku, 22 Dec 2026 | Before | With the map | Difference |
+| Claude Haiku | Without the map | With the map | |
 | --- | ---: | ---: | ---: |
-| Input tokens | 619,664 | 218,468 | -65% |
-| Turns | 69 | 37 | -46% |
-| Cost reported by the CLI | US$ 0.0314 | US$ 0.0219 | -30% |
-| Median time | 11.0 s | 7.2 s | -35% |
+| Input tokens | 619,664 | 218,468 | **−65%** |
+| Reported cost | US$ 0.0314 | US$ 0.0219 | **−30%** |
+| Median time | 11.0 s | 7.2 s | **−35%** |
 | Correct answers | 12 of 12 | 12 of 12 | same |
 
-**Limits of the measurement:** 6 questions, twice each, code reading only. On Codex, over 3 questions, input fell 61%, but only 9% outside the cache. Antigravity has not been measured yet. Do not take these numbers as a guarantee for your project.
+That is only 6 reading questions, asked twice. Your project may differ.
 
-## Security and privacy
+## Security
 
-- History stays on your PC, in SQLite, with the content protected by DPAPI. Private conversations stay in memory only, until you close the app.
-- External agents send data to their providers and follow their own policies and costs.
-- A Git worktree separates changes, but it **is not a sandbox**. Agents run with your account's privileges and can read logins saved in your profile. Use repositories and executables you trust.
-- Credential filters are heuristic. Do not paste secrets into messages.
+- History stays on your PC, protected by Windows. Private conversations are gone when you close the app.
+- External agents send data to their providers and may charge you.
+- A Git worktree separates changes, but it **is not a sandbox**: agents run with your account. Use projects and programs you trust.
 
 ## Availability
 
-Preview in development, with no public download. This page presents the project; the source code is private.
+Preview in development, with no public download. This page shows the project; the code is private.
