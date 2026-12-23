@@ -7,9 +7,11 @@
   <img src="docs/img/topo/partitura-en-light.svg" alt="Orquestra. A staff with five lines, one per branch. Notes go through proposal, review and critique and reach your decision. Whatever fails is repeated." width="100%">
 </picture>
 
-**A Windows studio where conversations, terminal, agents and branches live in the same project.**
+**A Windows app that puts several coding agents to work on the same project.**
 
-[Pick a path](#pick-a-path) · [Savings](#token-savings) · [Security](#security) · [Português](README.md)
+Each task runs in its own Git worktree. You compare what each agent did and decide what gets in.
+
+[Pick a path](#pick-a-path) · [What to expect](#what-to-expect-today) · [Security](#security) · [Português](README.md)
 
 </div>
 
@@ -58,10 +60,10 @@ Up to six tasks at once, each in its own Git worktree. You compare the results a
 | Agent | What it does here |
 | --- | --- |
 | Codex | writes in the task worktree |
-| Claude Code | reads and analyzes |
-| GitHub Copilot | chats |
-| Antigravity | plans |
-| Aider and OpenCode | use local Ollama models |
+| Claude Code | reads the project and analyzes |
+| GitHub Copilot | answers the text you send, without opening the project |
+| Antigravity | reads the project and plans |
+| Aider and OpenCode | suggest code with local Ollama models, without changing files |
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/estudio/m-inicio-dark.webp">
@@ -84,18 +86,17 @@ Seven themes, accent color, a terminal palette of its own and text size with **C
 
 </details>
 
+## What to expect today
+
+We tried three tasks on a test project: fixing a bug, building a feature across three files with three agents, and reviewing faulty code.
+
+- Codex and Copilot split the work well. The merged result passed every test, after two fixes requested by a person.
+- The local model explains code and helps with simple tasks, but it got its share of the feature wrong and was not reliable as a reviewer.
+- One date bug got past the agents and only a test caught it. **Run your project's tests before accepting.**
+
 ## Token savings
 
-Orquestra builds a map of the code on your PC and sends it with the request. The agent searches less.
-
-| Claude Haiku | Without the map | With the map | |
-| --- | ---: | ---: | ---: |
-| Input tokens | 619,664 | 218,468 | **−65%** |
-| Reported cost | US$ 0.0314 | US$ 0.0219 | **−30%** |
-| Median time | 11.0 s | 7.2 s | **−35%** |
-| Correct answers | 12 of 12 | 12 of 12 | same |
-
-That is only 6 reading questions, asked twice. Your project may differ.
+The app builds a map of the code on your PC and sends it with the request, so the agent searches less. Across 6 reading questions asked twice to Claude Haiku, input tokens fell 65% and cost fell 30%, with the same 12 correct answers. Your project may differ.
 
 ## Security
 

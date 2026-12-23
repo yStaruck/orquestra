@@ -7,9 +7,11 @@
   <img src="docs/img/topo/partitura-pt-light.svg" alt="Orquestra. Uma pauta com cinco linhas, uma por branch. As notas passam por proposta, revisão e crítica e chegam à sua decisão. O que falha volta." width="100%">
 </picture>
 
-**Um estúdio para Windows onde conversas, terminal, agentes e branches ficam no mesmo projeto.**
+**Um aplicativo para Windows que coloca vários agentes de código para trabalhar no mesmo projeto.**
 
-[Escolha um caminho](#escolha-um-caminho) · [Economia](#economia-de-tokens) · [Segurança](#segurança) · [English](README.en.md)
+Cada tarefa roda em uma cópia Git separada. Você compara o que cada agente fez e decide o que entra.
+
+[Escolha um caminho](#escolha-um-caminho) · [O que esperar](#o-que-esperar-hoje) · [Segurança](#segurança) · [English](README.en.md)
 
 </div>
 
@@ -58,10 +60,10 @@ Até seis tarefas ao mesmo tempo, cada uma em sua cópia Git. Você compara os r
 | Agente | O que faz aqui |
 | --- | --- |
 | Codex | escreve na cópia da tarefa |
-| Claude Code | lê e analisa |
-| GitHub Copilot | conversa |
-| Antigravity | planeja |
-| Aider e OpenCode | usam modelos locais do Ollama |
+| Claude Code | lê o projeto e analisa |
+| GitHub Copilot | responde ao texto que você envia, sem abrir o projeto |
+| Antigravity | lê o projeto e planeja |
+| Aider e OpenCode | sugerem código com modelos locais do Ollama, sem alterar arquivos |
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/estudio/m-inicio-dark.webp">
@@ -84,18 +86,17 @@ Sete temas, cor de destaque, terminal próprio e tamanho do texto com **Ctrl +**
 
 </details>
 
+## O que esperar hoje
+
+Ensaiamos três tarefas em um projeto de teste: corrigir um defeito, criar uma função em três arquivos com três agentes e revisar código com erro.
+
+- Codex e Copilot dividiram o trabalho bem. O resultado integrado passou em todos os testes, depois de duas correções pedidas por uma pessoa.
+- O modelo local explica código e ajuda em tarefas simples, mas errou a parte que recebeu e não serviu como revisor.
+- Um erro de data passou pelos agentes e só apareceu em um teste. **Rode os testes do projeto antes de aceitar.**
+
 ## Economia de tokens
 
-O Orquestra monta no seu PC um mapa do código e o envia com o pedido. O agente procura menos.
-
-| Claude Haiku | Sem o mapa | Com o mapa | |
-| --- | ---: | ---: | ---: |
-| Tokens de entrada | 619.664 | 218.468 | **−65%** |
-| Custo informado | US$ 0,0314 | US$ 0,0219 | **−30%** |
-| Tempo mediano | 11,0 s | 7,2 s | **−35%** |
-| Respostas certas | 12 de 12 | 12 de 12 | igual |
-
-São só 6 perguntas de leitura, feitas duas vezes. O seu projeto pode dar outro resultado.
+O app monta no seu PC um mapa do código e o envia com o pedido, para o agente procurar menos. Em 6 perguntas de leitura feitas duas vezes ao Claude Haiku, os tokens de entrada caíram 65% e o custo, 30%, com as mesmas 12 respostas certas. O seu projeto pode dar outro resultado.
 
 ## Segurança
 
