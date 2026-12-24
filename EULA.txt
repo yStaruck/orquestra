@@ -1,0 +1,34 @@
+Contrato de uso do Orquestra
+Versão 1.0, dezembro de 2026. Titular: yStaruck.
+
+Ao instalar ou usar o Orquestra, você concorda com estes termos. Se não concordar, não instale.
+
+1. O que você pode fazer
+Instalar e usar o Orquestra de graça, em casa ou no trabalho, em quantos computadores quiser.
+O que você cria com ele é seu.
+
+2. O que não é permitido
+Redistribuir, hospedar, revender ou alugar o instalador ou os arquivos do programa. Modificar o
+programa ou tentar extrair o código-fonte, exceto no que a lei brasileira permitir. A fonte oficial
+é a página de Releases em github.com/yStaruck/orquestra.
+
+3. Agentes e contas de terceiros
+O Orquestra chama programas que você instalou, como Claude Code e Codex, com as suas contas. Eles
+enviam aos respectivos provedores o que leem do projeto e podem cobrar ou consumir a sua cota. Valem
+os termos de cada provedor.
+
+4. Dados
+O Orquestra não tem conta, telemetria nem servidor próprio. O histórico fica no seu computador.
+
+5. Versão prévia e responsabilidade
+Esta é uma versão prévia, oferecida como está. Agentes erram: revise as mudanças, rode os testes e
+mantenha cópia dos seus projetos. Uma cópia Git separa as mudanças, mas não isola os agentes, que
+rodam com a sua conta do Windows. No limite permitido pela lei, o titular não responde por perda de
+dados, cobranças de provedores ou danos indiretos. Direitos do consumidor previstos em lei não são
+afetados.
+
+6. Bibliotecas de terceiros
+Seguem as próprias licenças, reunidas em TERCEIROS.txt, na pasta do programa.
+
+7. Lei
+Vale a lei brasileira.
