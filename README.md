@@ -98,6 +98,7 @@ Até seis tarefas ao mesmo tempo, cada uma em sua cópia Git. Você revisa, come
 
 - **De outro agente:** o Claude Code e o Codex, abertos fora do app, podem consultar a sua equipe por MCP. Ela só lê a pasta em que eles foram abertos.
 - **Do celular:** acompanhe e comece tarefas pelo navegador, com pareamento por QR. Fica desligado até você ligar e não abre porta para a internet.
+- **Versão nova:** o app consulta esta página ao abrir e avisa. Não envia dados seus nem baixa nada sozinho.
 
 </details>
 

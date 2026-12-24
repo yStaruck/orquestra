@@ -19,6 +19,8 @@ os termos de cada provedor.
 
 4. Dados
 O Orquestra não tem conta, telemetria nem servidor próprio. O histórico fica no seu computador.
+Ao abrir, ele consulta a página pública de versões no GitHub, sem enviar dados seus. Dá para
+desligar em Preferências, Geral.
 
 5. Versão prévia e responsabilidade
 Esta é uma versão prévia, oferecida como está. Agentes erram: revise as mudanças, rode os testes e
