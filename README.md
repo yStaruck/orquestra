@@ -1,106 +1,115 @@
 <div align="center">
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/topo/m/partitura-pt-dark.svg">
-  <source media="(max-width: 600px)" srcset="docs/img/topo/m/partitura-pt-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/topo/partitura-pt-dark.svg">
-  <img src="docs/img/topo/partitura-pt-light.svg" alt="Orquestra. Uma pauta com cinco linhas, uma por branch. As notas passam por proposta, revisão e crítica e chegam à sua decisão. O que falha volta." width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/vitrine/m-titulo-pt-dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-titulo-pt-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/vitrine/titulo-pt-dark.svg">
+  <img src="docs/img/vitrine/titulo-pt-light.svg" alt="Orquestra. Vários agentes de código. Você decide o que entra." width="830">
 </picture>
 
-**Vários agentes de código no mesmo projeto. Você decide o que entra.**
+Claude, Codex e modelos do seu PC no mesmo projeto, com as contas que você já tem.
 
-Aplicativo para Windows. Usa as contas que você já tem.
+<a href="https://github.com/yStaruck/orquestra/releases/latest"><img src="docs/img/vitrine/baixar-pt.svg" alt="Baixar para Windows" height="58"></a>
 
-### [Baixar para Windows](https://github.com/yStaruck/orquestra/releases/latest)
+Prévia gratuita · Windows 10 e 11 · sem cadastro · [English](README.en.md)
 
-<sub>Prévia gratuita · Windows 10 e 11 · sem conta no Orquestra e sem telemetria</sub>
-
-[O que dá para fazer](#o-que-dá-para-fazer) · [Instalar](#instalar) · [O que esperar](#o-que-esperar) · [Segurança](#segurança) · [English](README.en.md)
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-inicio.webp">
+  <img src="docs/img/vitrine/inicio.webp" alt="Tela inicial do Orquestra no tema azul: projetos recentes à esquerda e três caminhos no centro, conversar sobre um projeto, nova tarefa e dividir entre agentes." width="100%">
+</picture>
 
 </div>
 
-## O que dá para fazer
+## Pergunte a uma equipe
 
-### Perguntar a uma equipe
-
-Claude, Codex, Antigravity e um modelo do seu PC leem o projeto e respondem lado a lado, sem mudar nada. O **Maestro** divide o pedido, **@Nome** chama só um, e as respostas podem se conferir ou virar uma só.
+Cada agente lê o projeto e responde na sua parte, lado a lado. O **Maestro** divide o pedido, e `@Nome` chama só um.
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/estudio/m-equipe-dark.webp">
-  <source media="(max-width: 600px)" srcset="docs/img/estudio/m-equipe-light.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/estudio/equipe-dark.webp">
-  <img src="docs/img/estudio/equipe-light.webp" alt="Equipe respondendo a um pedido: Revisor, Segurança e Testes, cada um com a própria parte. À direita, cotas das contas, metas e uso do PC." width="100%">
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-equipe.webp">
+  <img src="docs/img/vitrine/equipe.webp" alt="Conversa no tema Aurora, verde: Revisor e Segurança respondem lado a lado. À direita, a cota de cada conta, as automações e o uso do PC." width="100%">
 </picture>
 
-### Dar uma meta e um limite
+## Dê uma meta e um limite
 
-Diga o que precisa ficar pronto e como conferir: um comando, como `npm test`, outro agente, ou os dois. O agente repete até passar ou até o limite de rodadas, tempo ou cota. Você para quando quiser e recebe um resumo.
+Diga como conferir: um comando, outro agente ou os dois. O trabalho se repete até passar ou até o limite de rodadas, tempo ou cota.
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/estudio/m-meta-dark.webp">
-  <source media="(max-width: 600px)" srcset="docs/img/estudio/m-meta-light.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/estudio/meta-dark.webp">
-  <img src="docs/img/estudio/meta-light.webp" alt="Meta cumprida na segunda de seis rodadas, com o critério, o resumo e o começo do diff." width="100%">
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-meta.webp">
+  <img src="docs/img/vitrine/meta.webp" alt="Meta cumprida no tema Âmbar, dourado: segunda de seis rodadas, conferida por npm test e pelo Codex, com um arquivo mudado." width="100%">
 </picture>
 
-### Revisar antes de aceitar
+## Revise antes de aceitar
 
-Quem escreve trabalha em uma cópia Git. Você lê o diff, comenta nas linhas, pede ajustes na mesma conversa e grava o commit ou abre um PR em rascunho. Até seis tarefas rodam juntas, para comparar e ficar com a melhor.
+As mudanças ficam em uma cópia Git. Comente na linha, peça o ajuste e só então grave o commit ou abra o PR.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-revisao.webp">
+  <img src="docs/img/vitrine/revisao.webp" alt="Revisão no tema Nebulosa, ameixa: diff com um comentário na linha nova e os botões Gravar commit e Enviar e abrir PR." width="100%">
+</picture>
+
+## Um propõe, outro revisa, o terceiro critica
+
+Nos **Fluxos**, cada etapa mostra o que fez e quanto usou. Nada segue sem o seu aceite.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-fluxos.webp">
+  <img src="docs/img/vitrine/fluxos.webp" alt="Fluxos no tema claro Marfim: histórico à esquerda, a proposta no centro e as rodadas de cada papel à direita." width="100%">
+</picture>
+
+## Trabalho e pessoal, sem misturar
+
+Cada conta tem login e cota próprios. Quando uma acaba, o app oferece outra, e quem escolhe é você.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-contas.webp">
+  <img src="docs/img/vitrine/contas.webp" alt="Contas de Claude e Codex nas preferências, no tema azul com destaque coral: uma em uso e outra pronta para usar em cada provedor." width="100%">
+</picture>
+
+## Com a sua cor
+
+São sete temas e quatro cores de destaque. Aqui, a mesma tela em Orquestra, Aurora, Âmbar, Nebulosa e Marfim.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-temas.webp">
+  <img src="docs/img/vitrine/temas.webp" alt="A mesma conversa cortada em cinco faixas diagonais, uma por tema: azul, verde, dourado, ameixa e claro." width="100%">
+</picture>
 
 <details>
-<summary><b>Mais recursos</b></summary>
+<summary><b>Também no app</b></summary>
 
-- **Várias contas:** trabalho e pessoal, com login e cota próprios. Quando uma acaba, o app oferece outra e você decide.
+- **Várias tarefas:** até seis ao mesmo tempo, para comparar e ficar com a melhor.
 - **Outros agentes:** adicione os que falam ACP, como Gemini CLI, OpenCode ou Goose.
-- **Fluxos:** um agente propõe, outro revisa, um terceiro critica. Nada anda sem o seu aceite.
-- **Sem internet:** com um modelo local, a conversa roda no seu PC.
-- **Automações:** um pedido de leitura que se repete no horário escolhido e só avisa quando há novidade.
-- **De outro agente:** Claude Code e Codex, abertos fora do app, consultam a sua equipe por MCP, só para leitura.
-- **Do celular:** acompanhe e comece tarefas pelo navegador.
-- **Teclado:** **Ctrl + K** acha tarefas, conversas, projetos e comandos; **Ctrl + N** começa uma tarefa.
-- **Sete temas** e terminal próprio.
+- **Sem internet:** converse com um modelo que roda no seu PC.
+- **Automações:** um pedido de leitura que se repete no horário escolhido.
+- **Do celular:** acompanhe e comece tarefas pelo navegador. Vem desligado e exige pareamento.
+- **Por MCP:** Claude Code e Codex, abertos fora do app, consultam a sua equipe, só para leitura.
+- **Teclado:** **Ctrl + K** busca em tudo, **Ctrl + N** começa uma tarefa. Há um terminal próprio.
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/estudio/m-fluxos-dark.webp">
-  <source media="(max-width: 600px)" srcset="docs/img/estudio/m-fluxos-light.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/estudio/fluxos-dark.webp">
-  <img src="docs/img/estudio/fluxos-light.webp" alt="Fluxos com o histórico à esquerda, a proposta no centro e o caminho de cada revisão à direita." width="100%">
-</picture>
-
-</details>
-
-<details>
-<summary><b>O que cada agente faz aqui</b></summary>
-
-| Agente | Papel |
+| Agente | O que faz aqui |
 | --- | --- |
 | Claude Code e Codex | leem na conversa e escrevem na cópia da tarefa |
+| Agentes ACP | escrevem na cópia da tarefa |
 | Antigravity | lê o projeto e planeja |
-| GitHub Copilot | responde ao texto que você envia, sem abrir o projeto |
 | OpenCode | lê o projeto com um modelo do seu PC |
-| Aider | responde com um modelo do seu PC ao código enviado junto |
-| Agentes ACP que você adicionar | escrevem na cópia da tarefa |
+| GitHub Copilot e Aider | respondem ao texto ou código que você envia |
 
 </details>
 
-## Instalar
+## Instale
 
-1. Baixe o instalador em [Releases](https://github.com/yStaruck/orquestra/releases/latest). Ele instala só para você, sem pedir administrador.
-2. O instalador **ainda não tem assinatura digital**, então o Windows pode avisar. Confira o SHA-256 publicado com ele.
-3. Instale e conecte ao menos um agente: Claude Code, Codex ou Antigravity. Para modelos locais, o Ollama. As tarefas que mudam código precisam do Git.
+1. **Baixe** o instalador em [Releases](https://github.com/yStaruck/orquestra/releases/latest). Ele não pede administrador.
+2. **Confira** o SHA-256 publicado com ele e abra. O instalador ainda não tem assinatura digital, então o Windows pode avisar.
+3. **Conecte** um agente: Claude Code, Codex, Antigravity ou um modelo local pelo Ollama. Para mudar código, instale também o Git.
 
-## O que esperar
+## Antes de usar
 
-É uma **prévia**. Em um ensaio com três tarefas, Codex e Copilot dividiram bem o trabalho e o resultado passou nos testes depois de duas correções pedidas por uma pessoa. O modelo local errou a parte dele. Um erro de data passou por todos os agentes e só apareceu em um teste. **Rode os testes do projeto antes de aceitar.**
+- **É uma prévia.** Metas e agentes ACP só foram testados com agentes simulados, e várias contas, sem uma segunda conta real. Rode os testes do seu projeto antes de aceitar.
+- **A cópia Git não é uma sandbox.** Os agentes rodam com a sua conta do Windows. Use em projetos de confiança.
+- **Agentes externos enviam dados** aos provedores deles e podem cobrar. O histórico do app fica no seu PC.
+- **O app não lê nem mostra suas senhas.** O login é na ferramenta oficial de cada agente. Não há telemetria: ao abrir, ele só consulta no GitHub se há versão nova.
 
-As metas foram testadas com um agente simulado e Git de verdade. Falta uso longo com contas reais.
+<div align="center">
 
-## Segurança
+[Relatar um problema](https://github.com/yStaruck/orquestra/issues) · [Versões](https://github.com/yStaruck/orquestra/releases) · [Contrato de uso](EULA.txt)
 
-- **A cópia Git separa mudanças, mas não é uma sandbox.** Agentes e comandos rodam com a sua conta do Windows. Use em projetos de confiança.
-- O histórico fica no seu PC, protegido pelo Windows. Agentes externos enviam dados aos provedores deles e podem cobrar.
-- O app não lê nem mostra as senhas e os tokens das suas contas. O login é da CLI oficial.
-- O acesso pelo celular começa desligado, exige pareamento e não abre porta para a internet.
-- Ao abrir, o app consulta a versão mais nova no GitHub, sem enviar dados seus. Dá para desligar.
-
-Encontrou um problema? [Conte aqui](https://github.com/yStaruck/orquestra/issues). O código é privado, e o uso segue o [contrato](EULA.txt).
+</div>

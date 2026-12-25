@@ -1,106 +1,115 @@
 <div align="center">
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/topo/m/partitura-en-dark.svg">
-  <source media="(max-width: 600px)" srcset="docs/img/topo/m/partitura-en-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/topo/partitura-en-dark.svg">
-  <img src="docs/img/topo/partitura-en-light.svg" alt="Orquestra. A staff with five lines, one per branch. Notes go through proposal, review and critique and reach your decision. Whatever fails is repeated." width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/vitrine/m-titulo-en-dark.svg">
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-titulo-en-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/vitrine/titulo-en-dark.svg">
+  <img src="docs/img/vitrine/titulo-en-light.svg" alt="Orquestra. Many coding agents. You decide what gets in." width="830">
 </picture>
 
-**Several coding agents on the same project. You decide what gets in.**
+Claude, Codex and models on your own PC in one project, using the accounts you already have.
 
-A Windows app that uses the accounts you already have.
+<a href="https://github.com/yStaruck/orquestra/releases/latest"><img src="docs/img/vitrine/baixar-en.svg" alt="Download for Windows" height="58"></a>
 
-### [Download for Windows](https://github.com/yStaruck/orquestra/releases/latest)
+Free preview · Windows 10 and 11 · interface in Portuguese · [Português](README.md)
 
-<sub>Free preview · Windows 10 and 11 · no Orquestra account and no telemetry · interface in Portuguese</sub>
-
-[What you can do](#what-you-can-do) · [Install](#install) · [What to expect](#what-to-expect) · [Security](#security) · [Português](README.md)
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-inicio.webp">
+  <img src="docs/img/vitrine/inicio.webp" alt="Orquestra home screen in the blue theme: recent projects on the left and three paths in the center, talk about a project, new task and split between agents." width="100%">
+</picture>
 
 </div>
 
-## What you can do
+## Ask a team
 
-### Ask a team
-
-Claude, Codex, Antigravity and a model on your PC read the project and answer side by side, without changing anything. The **Maestro** splits the request, **@Name** calls just one, and the answers can check each other or become a single one.
+Each agent reads the project and answers its own part, side by side. The **Maestro** splits the request, and `@Name` calls just one.
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/estudio/m-equipe-dark.webp">
-  <source media="(max-width: 600px)" srcset="docs/img/estudio/m-equipe-light.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/estudio/equipe-dark.webp">
-  <img src="docs/img/estudio/equipe-light.webp" alt="A team answering a request: Reviewer, Security and Tests, each with its own part. On the right, account quotas, goals and PC usage." width="100%">
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-equipe.webp">
+  <img src="docs/img/vitrine/equipe.webp" alt="Conversation in the green Aurora theme: Reviewer and Security answer side by side. On the right, the quota of each account, automations and PC usage." width="100%">
 </picture>
 
-### Set a goal and a limit
+## Set a goal and a limit
 
-Say what must be ready and how to check it: a command such as `npm test`, another agent, or both. The agent repeats until it passes or reaches the limit of rounds, time or quota. You can stop it at any time, and you get a summary.
+Say how to check it: a command, another agent or both. The work repeats until it passes or reaches the limit of rounds, time or quota.
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/estudio/m-meta-dark.webp">
-  <source media="(max-width: 600px)" srcset="docs/img/estudio/m-meta-light.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/estudio/meta-dark.webp">
-  <img src="docs/img/estudio/meta-light.webp" alt="Goal met on the second of six rounds, with the criterion, the summary and the start of the diff." width="100%">
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-meta.webp">
+  <img src="docs/img/vitrine/meta.webp" alt="Goal met in the golden Âmbar theme: second of six rounds, checked by npm test and Codex, with one changed file." width="100%">
 </picture>
 
-### Review before accepting
+## Review before you accept
 
-Agents that write work in a Git copy. You read the diff, comment on lines, ask for changes in the same conversation, then commit or open a draft PR. Up to six tasks run together, so you can compare and keep the best.
+Changes stay in a Git copy. Comment on a line, ask for a fix, and only then commit or open the PR.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-revisao.webp">
+  <img src="docs/img/vitrine/revisao.webp" alt="Review in the plum Nebulosa theme: a diff with a comment on the new line and buttons to commit or open a PR." width="100%">
+</picture>
+
+## One proposes, one reviews, one critiques
+
+In **Flows**, each step shows what it did and how much it used. Nothing moves on without your approval.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-fluxos.webp">
+  <img src="docs/img/vitrine/fluxos.webp" alt="Flows in the light Marfim theme: history on the left, the proposal in the center and the rounds of each role on the right." width="100%">
+</picture>
+
+## Work and personal, kept apart
+
+Each account has its own login and quota. When one runs out, the app offers another, and you choose.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-contas.webp">
+  <img src="docs/img/vitrine/contas.webp" alt="Claude and Codex accounts in the preferences, in the blue theme with a coral accent: one in use and another ready for each provider." width="100%">
+</picture>
+
+## In your color
+
+There are seven themes and four accent colors. Here is the same screen in Orquestra, Aurora, Âmbar, Nebulosa and Marfim.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/img/vitrine/m-temas.webp">
+  <img src="docs/img/vitrine/temas.webp" alt="The same conversation cut into five diagonal strips, one per theme: blue, green, gold, plum and light." width="100%">
+</picture>
 
 <details>
-<summary><b>More features</b></summary>
+<summary><b>Also in the app</b></summary>
 
-- **Several accounts:** work and personal, each with its own sign-in and quota. When one runs out, the app offers another and you decide.
-- **Other agents:** add those that speak ACP, such as Gemini CLI, OpenCode or Goose.
-- **Flows:** one agent proposes, another reviews, a third critiques. Nothing moves without your approval.
-- **Offline:** with a local model, the conversation runs on your PC.
-- **Automations:** a read-only request that repeats at the time you choose and only alerts you when something is new.
-- **From another agent:** Claude Code and Codex, opened outside the app, can consult your team over MCP, read-only.
-- **From your phone:** follow and start tasks in the browser.
-- **Keyboard:** **Ctrl + K** finds tasks, conversations, projects and commands; **Ctrl + N** starts a task.
-- **Seven themes** and a built-in terminal.
+- **Several tasks:** up to six at once, to compare and keep the best.
+- **Other agents:** add the ones that speak ACP, such as Gemini CLI, OpenCode or Goose.
+- **Offline:** talk to a model that runs on your PC.
+- **Automations:** a read-only request that repeats at the time you choose.
+- **From your phone:** follow and start tasks in the browser. It is off by default and requires pairing.
+- **Over MCP:** Claude Code and Codex, opened outside the app, can consult your team, read-only.
+- **Keyboard:** **Ctrl + K** searches everything, **Ctrl + N** starts a task. There is a built-in terminal.
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="docs/img/estudio/m-fluxos-dark.webp">
-  <source media="(max-width: 600px)" srcset="docs/img/estudio/m-fluxos-light.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/estudio/fluxos-dark.webp">
-  <img src="docs/img/estudio/fluxos-light.webp" alt="Flows with history on the left, the proposal in the center and the path of each review on the right." width="100%">
-</picture>
-
-</details>
-
-<details>
-<summary><b>What each agent does here</b></summary>
-
-| Agent | Role |
+| Agent | What it does here |
 | --- | --- |
 | Claude Code and Codex | read in the conversation and write in the task copy |
+| ACP agents | write in the task copy |
 | Antigravity | reads the project and plans |
-| GitHub Copilot | answers the text you send, without opening the project |
 | OpenCode | reads the project with a model on your PC |
-| Aider | answers with a model on your PC, using the code sent along |
-| ACP agents you add | write in the task copy |
+| GitHub Copilot and Aider | answer the text or code you send |
 
 </details>
 
 ## Install
 
-1. Download the installer from [Releases](https://github.com/yStaruck/orquestra/releases/latest). It installs for your user only, no administrator needed.
-2. The installer is **not digitally signed yet**, so Windows may warn you. Check the SHA-256 published with it.
-3. Install and sign in to at least one agent: Claude Code, Codex or Antigravity. For local models, Ollama. Tasks that change code need Git.
+1. **Download** the installer from [Releases](https://github.com/yStaruck/orquestra/releases/latest). It does not ask for administrator rights.
+2. **Check** the SHA-256 published with it, then open it. The installer is not digitally signed yet, so Windows may warn you.
+3. **Connect** an agent: Claude Code, Codex, Antigravity or a local model through Ollama. To change code, install Git too.
 
-## What to expect
+## Before you use it
 
-This is a **preview**. In a trial with three tasks, Codex and Copilot split the work well, and the result passed the tests after two fixes requested by a person. The local model got its part wrong. One date bug got past every agent and only a test caught it. **Run your project's tests before accepting.**
+- **This is a preview.** Goals and ACP agents have only been tested with simulated agents, and several accounts without a second real one. Run your project's tests before you accept.
+- **A Git copy is not a sandbox.** Agents run with your Windows account. Use it on projects you trust.
+- **External agents send data** to their providers and may charge you. The app history stays on your PC.
+- **The app does not read or show your passwords.** You sign in with each agent's official tool. There is no telemetry: on start, it only checks GitHub for a new version.
 
-Goals were tested with a simulated agent and real Git. Long use with real accounts is still missing.
+<div align="center">
 
-## Security
+[Report a problem](https://github.com/yStaruck/orquestra/issues) · [Releases](https://github.com/yStaruck/orquestra/releases) · [Terms of use](EULA.txt)
 
-- **The Git copy separates changes, but it is not a sandbox.** Agents and commands run with your Windows account. Use projects you trust.
-- History stays on your PC, protected by Windows. External agents send data to their providers and may charge you.
-- The app does not read or show your account passwords and tokens. Sign-in belongs to the official CLI.
-- Phone access starts turned off, requires pairing and opens no port to the internet.
-- When it opens, the app checks GitHub for the latest version, without sending your data. You can turn this off.
-
-Found a problem? [Tell us here](https://github.com/yStaruck/orquestra/issues). The code is private, and use follows the [agreement](EULA.txt) (in Portuguese).
+</div>
