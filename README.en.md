@@ -77,6 +77,7 @@ There are seven themes and four accent colors. Here is the same screen in Orques
 <details>
 <summary><b>Also in the app</b></summary>
 
+- **Continuous conversation:** on the next request, Claude and Codex remember what was said in the task.
 - **Several tasks:** up to six at once, to compare and keep the best.
 - **Other agents:** add the ones that speak ACP, such as Gemini CLI, OpenCode or Goose.
 - **Offline:** talk to a model that runs on your PC.
@@ -103,9 +104,9 @@ There are seven themes and four accent colors. Here is the same screen in Orques
 
 ## Before you use it
 
-- **This is a preview.** Goals and ACP agents have only been tested with simulated agents, and several accounts without a second real one. Run your project's tests before you accept.
+- **This is a preview.** Tasks and goals were tested with real Claude and Codex accounts on small projects. ACP agents only with a simulated one, and several accounts without a second real one. Run your project's tests before you accept.
 - **A Git copy is not a sandbox.** Agents run with your Windows account. Use it on projects you trust.
-- **External agents send data** to their providers and may charge you. The app history stays on your PC.
+- **External agents send data** to their providers and may charge you. The app history stays on your PC. To continue a conversation, Claude and Codex also save the session there; turn it off under **Preferências → Agentes**.
 - **The app does not read or show your passwords.** You sign in with each agent's official tool. There is no telemetry: on start, it only checks GitHub for a new version.
 
 <div align="center">

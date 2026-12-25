@@ -77,6 +77,7 @@ São sete temas e quatro cores de destaque. Aqui, a mesma tela em Orquestra, Aur
 <details>
 <summary><b>Também no app</b></summary>
 
+- **Conversa contínua:** no pedido seguinte, Claude e Codex lembram do que já foi dito na tarefa.
 - **Várias tarefas:** até seis ao mesmo tempo, para comparar e ficar com a melhor.
 - **Outros agentes:** adicione os que falam ACP, como Gemini CLI, OpenCode ou Goose.
 - **Sem internet:** converse com um modelo que roda no seu PC.
@@ -103,9 +104,9 @@ São sete temas e quatro cores de destaque. Aqui, a mesma tela em Orquestra, Aur
 
 ## Antes de usar
 
-- **É uma prévia.** Metas e agentes ACP só foram testados com agentes simulados, e várias contas, sem uma segunda conta real. Rode os testes do seu projeto antes de aceitar.
+- **É uma prévia.** Tarefas e metas foram testadas com Claude e Codex reais em projetos pequenos. Agentes ACP, só com um agente simulado, e várias contas, sem uma segunda conta real. Rode os testes do seu projeto antes de aceitar.
 - **A cópia Git não é uma sandbox.** Os agentes rodam com a sua conta do Windows. Use em projetos de confiança.
-- **Agentes externos enviam dados** aos provedores deles e podem cobrar. O histórico do app fica no seu PC.
+- **Agentes externos enviam dados** aos provedores deles e podem cobrar. O histórico do app fica no seu PC. Para continuar a conversa, o Claude e o Codex também gravam a sessão nele; dá para desligar em **Preferências → Agentes**.
 - **O app não lê nem mostra suas senhas.** O login é na ferramenta oficial de cada agente. Não há telemetria: ao abrir, ele só consulta no GitHub se há versão nova.
 
 <div align="center">
